@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Escola DNC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--MENU SUPERIOR-->
+    <div id="menu_superior">
+        <a target="_blank" href="https://app.itsdnc.com.br/aluno"><img src="imagens/logo.svg" id="logo_1"></a>
+            <H1 id="txt_top">
+                Dê os primeiros passos da<BR>
+                sua carreira em Tecnologia
+            </H1>
+            <P id="txt_sub">
+                Inscreva-se no curso gratuito de Introdução à<BR>
+                Tecnologia da DNC School e aprenda os principais<BR>
+                fundamentos para construir experiências efetivas.
+            </P>
+        </div>
+<!--MENU INFORMATIVO-->
+        <div id="menu_informacional">
+            <P class="txt_informativo">
+                <IMG src="Icones/certificado.svg" class="icone" id="certificado">
+                Certificado de conclusão
+            </P>
+            <P class="txt_informativo">
+                <img src="Icones/relogio.svg" class="icone" id="relogio">
+                4 horas de conteúdo
+            </P>
+            <p class="txt_informativo">
+                <img src="Icones/camera.svg" class="icone" id="camera">
+                Aulas online gravadas
+            </p>
+        </div>
+<!--VIDEO DE DEPOIMENTO-->
+        <div id="secao_video">
+            <iframe id="video" width="502" height="283" src="https://www.youtube.com/embed/ITxGkd9h4n4" title="DNC - A escola inovadora que forma profissionais de alta perfomance" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <DIV>
+                <h1 id="titulo_video">
+                    Aprenda com especialistas e <br>
+                    comece seu primeiro projeto     
+                </h1><br><br>
+                <p id="texto_video">
+                    Conheça o processo de desenvolvimento e entenda como utilizar<br>
+                    os principais métodos e ferramentas da área para resolver<br>
+                    problemas complexos.<br><br>
+                    Conquiste seu certificado e desenvolva um projeto prático para<br>
+                    aplicar seus conhecimentos.
+                </p>
+            </DIV>
+        </div>
+<!--CARROSSEL-->
+        <div id="carrossel">
+                <h1 id="txt_carrossel">
+                    Mais de 500 alunos já iniciaram seus estudos
+                </h1>
+<!--CARDS JS-->
+            <div id="div_cards">
+                <img id="seta_esquerda" class="setas" onclick="RolarParaEsquerda()" src="Icones/seta_esquerda.svg" >
+                <img class="cards" id="card_1" src="Carrossel/Carrossel1_.svg" >
+                <img class="cards" id="card_2" src="Carrossel/Carrossel2_.svg" >
+                <img class="cards" id="card_3" src="Carrossel/Carrosel3_.svg" >
+                <img id="seta_direita" class="setas" onclick="RolarParaDireita()" src="Icones/seta_direita.svg" >
+            </div>
+        </div>   
+<!--FORMULARIO-->     
+        <div id="formulario">
+            <h1 id="titulo_formulario">
+                Comece agora mesmo e dê o próximo passo da sua carreira
+            </h1>
+            <form  action="https://api.sheetmonkey.io/form/7Wp1m7X6PJcz76fxK843Nc" method="post">
+                <input type="text" placeholder="Nome:" name="Name" required><br>
+                <input type="email" placeholder="E-mail:" name="Email" required><br>
+                <input type="number" placeholder="Tefefone:" name="Fone" required><br>
+                <input type="hidden" name="Created" value="x-sheetmonkey-current-date-time" />
+                <button type="submit">
+                    Acesse a ementa grátis
+                </button>
+            </form>
+        </div>
+    <script src="index.js"></script>
+</body>     
+</html>
